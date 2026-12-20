@@ -292,7 +292,7 @@ nav.scrolled {
 
 .nav-links {
   display: flex;
-  gap: 35px;
+  gap: 28px;
   list-style: none;
 }
 
@@ -523,6 +523,132 @@ nav.scrolled {
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.6;
+}
+
+/* --- PROFESSIONAL EXPERIENCE --- */
+.impact-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 35px;
+}
+
+.impact-stat-card {
+  padding: 28px 24px;
+  border-radius: 18px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.impact-stat-value {
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.impact-stat-label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.experience-card {
+  padding: 45px;
+  border-radius: 24px;
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(229, 192, 96, 0.14);
+}
+
+.experience-department {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold-primary);
+  margin-bottom: 10px;
+}
+
+.experience-header h3 {
+  font-size: 1.9rem;
+}
+
+.experience-date-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  background: rgba(229, 192, 96, 0.08);
+  border: 1px solid rgba(229, 192, 96, 0.25);
+  color: var(--gold-light);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.experience-columns {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 40px;
+}
+
+.experience-column h4 {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-primary);
+}
+
+.experience-column h4 i {
+  color: var(--gold-primary);
+  font-size: 1rem;
+}
+
+.achievements-column {
+  background: rgba(229, 192, 96, 0.03);
+  border: 1px solid rgba(229, 192, 96, 0.12);
+  border-radius: 16px;
+  padding: 26px;
+}
+
+.experience-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.experience-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.experience-list li i {
+  color: var(--gold-primary);
+  font-size: 0.78rem;
+  margin-top: 6px;
+  flex-shrink: 0;
 }
 
 /* --- MY MISSION --- */
@@ -779,13 +905,63 @@ nav.scrolled {
   position: relative;
 }
 
+.timeline-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
 .timeline-date {
   font-family: var(--font-heading);
   font-size: 0.9rem;
   font-weight: 700;
   color: var(--gold-primary);
-  margin-bottom: 10px;
   letter-spacing: 1px;
+}
+
+.timeline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.timeline-badge-work {
+  background: rgba(229, 192, 96, 0.14);
+  border: 1px solid rgba(229, 192, 96, 0.35);
+  color: var(--gold-light);
+}
+
+.timeline-badge-edu {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text-secondary);
+}
+
+.timeline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold-primary);
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+.timeline-link:hover {
+  color: var(--gold-light);
+  gap: 9px;
 }
 
 .timeline-title {
@@ -892,6 +1068,7 @@ nav.scrolled {
   font-size: 1.05rem;
   font-weight: 600;
   color: var(--text-primary);
+  overflow-wrap: anywhere;
 }
 
 .contact-form {
@@ -1059,6 +1236,15 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .impact-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
   .timeline::after {
     left: 31px;
   }
@@ -1136,6 +1322,36 @@ footer {
 
   .expertise-grid {
     grid-template-columns: 1fr;
+  }
+
+  .impact-stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .impact-stat-card {
+    padding: 20px 16px;
+  }
+
+  .impact-stat-value {
+    font-size: 1.9rem;
+  }
+
+  .experience-card {
+    padding: 28px 22px;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .experience-header h3 {
+    font-size: 1.55rem;
+  }
+
+  .achievements-column {
+    padding: 20px;
   }
 
   .project-card {
